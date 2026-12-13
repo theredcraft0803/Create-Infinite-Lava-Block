@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "create_infinite_lava_block:item/unfinished_lava_steel_bucket"
-  }
-}
